@@ -1,0 +1,28 @@
+{
+  "name": "Customer",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Customer's full name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Any additional notes about the customer"
+    }
+  },
+  "required": [
+    "name",
+    "phone"
+  ]
+}

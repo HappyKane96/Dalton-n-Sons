@@ -1,0 +1,49 @@
+{
+  "name": "Vehicle",
+  "type": "object",
+  "properties": {
+    "customer_id": {
+      "type": "string",
+      "description": "Reference to the customer who owns this vehicle"
+    },
+    "vehicle_type": {
+      "type": "string",
+      "enum": [
+        "car",
+        "motorcycle"
+      ],
+      "default": "car",
+      "description": "Type of vehicle"
+    },
+    "make": {
+      "type": "string",
+      "description": "Vehicle manufacturer (e.g., Toyota, Yamaha)"
+    },
+    "model": {
+      "type": "string"
+    },
+    "year": {
+      "type": "number"
+    },
+    "vin": {
+      "type": "string",
+      "description": "Vehicle Identification Number"
+    },
+    "license_plate": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "mileage": {
+      "type": "number",
+      "description": "Current mileage"
+    }
+  },
+  "required": [
+    "customer_id",
+    "make",
+    "model",
+    "year"
+  ]
+}

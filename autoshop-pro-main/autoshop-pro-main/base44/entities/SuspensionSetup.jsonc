@@ -1,0 +1,133 @@
+{
+  "name": "SuspensionSetup",
+  "type": "object",
+  "properties": {
+    "vehicle_id": {
+      "type": "string",
+      "description": "Reference to the motorcycle"
+    },
+    "setup_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "setup_name": {
+      "type": "string",
+      "description": "Name for this setup (e.g., Track Setup, Street Setup)"
+    },
+    "fork_compression_clickers": {
+      "type": "number",
+      "description": "Fork compression clicker setting (clicks out)"
+    },
+    "fork_rebound_clickers": {
+      "type": "number",
+      "description": "Fork rebound clicker setting (clicks out)"
+    },
+    "fork_oil_level": {
+      "type": "number",
+      "description": "Fork oil level in mm"
+    },
+    "fork_oil_weight": {
+      "type": "string",
+      "description": "Fork oil weight (e.g., 5W, 10W)"
+    },
+    "fork_compression_shim_stack": {
+      "type": "array",
+      "description": "Fork compression damping shim stack",
+      "items": {
+        "type": "object",
+        "properties": {
+          "valve_name": {
+            "type": "string"
+          },
+          "shim_spec": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "fork_rebound_shim_stack": {
+      "type": "array",
+      "description": "Fork rebound damping shim stack",
+      "items": {
+        "type": "object",
+        "properties": {
+          "valve_name": {
+            "type": "string"
+          },
+          "shim_spec": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "shock_low_speed_compression": {
+      "type": "number",
+      "description": "Shock LSC setting (clicks out)"
+    },
+    "shock_high_speed_compression": {
+      "type": "number",
+      "description": "Shock HSC setting (turns out)"
+    },
+    "shock_rebound": {
+      "type": "number",
+      "description": "Shock rebound setting (clicks out)"
+    },
+    "shock_compression_shim_stack": {
+      "type": "array",
+      "description": "Shock compression damping shim stack",
+      "items": {
+        "type": "object",
+        "properties": {
+          "valve_name": {
+            "type": "string"
+          },
+          "shim_spec": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "shock_rebound_shim_stack": {
+      "type": "array",
+      "description": "Shock rebound damping shim stack",
+      "items": {
+        "type": "object",
+        "properties": {
+          "valve_name": {
+            "type": "string"
+          },
+          "shim_spec": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "fork_spring_rate": {
+      "type": "string",
+      "description": "Fork spring rate"
+    },
+    "shock_spring_rate": {
+      "type": "string",
+      "description": "Shock spring rate"
+    },
+    "front_sag": {
+      "type": "number",
+      "description": "Front sag measurement in mm"
+    },
+    "rear_sag": {
+      "type": "number",
+      "description": "Rear sag measurement in mm"
+    },
+    "rider_weight": {
+      "type": "number",
+      "description": "Rider weight with gear in lbs"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "vehicle_id",
+    "setup_date"
+  ]
+}
